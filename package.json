@@ -27,7 +27,7 @@
     "framer-motion": "^12.2.0",
     "lucide-react": "^0.468.0",
     "mapbox-gl": "^3.9.4",
-    "next": "^14.2.23",
+    "next": "14.2.35",
     "next-auth": "^4.24.11",
     "next-sanity": "^9.8.37",
     "react": "^18",
